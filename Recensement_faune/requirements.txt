@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+opencv-python
+ultralytics    # YOLO, RT-DETR, ByteTrack et BoT-SORT
+sahi           # inférence par tuiles pour les petits animaux
+geopandas      # cartes de densité (phase 3)
+streamlit      # démo (phase 5)

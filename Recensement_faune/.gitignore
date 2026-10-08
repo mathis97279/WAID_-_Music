@@ -1,0 +1,23 @@
+# Données téléchargées ou recalculables : les notebooks les recréent
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# Vidéos de test (trop volumineuses pour GitHub)
+data/videos/*
+!data/videos/.gitkeep
+
+# Modèles entraînés et prédictions (volumineux)
+models/*
+!models/.gitkeep
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+runs/
+*.pt
+
+# Fichiers système et d'éditeur
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.claude/
+.vscode/

@@ -1,0 +1,7 @@
+# Configuration du jeu de données au format YOLO (à compléter après l'exploration de WAID)
+path: data/processed
+train: images/train
+val: images/val
+test: images/test
+
+names: {}
