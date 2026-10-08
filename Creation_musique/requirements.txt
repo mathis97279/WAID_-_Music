@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+pretty_midi
+pyfluidsynth   # écoute des MIDI (nécessite aussi le paquet système fluidsynth)
+torch          # à partir de la phase 3

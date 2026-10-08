@@ -1,0 +1,18 @@
+# Données téléchargées ou recalculables : le notebook les recrée
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Modèles entraînés et morceaux générés (volumineux)
+models/*
+!models/.gitkeep
+outputs/generations/*
+!outputs/generations/.gitkeep
+
+# Fichiers système et d'éditeur
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.claude/
+.vscode/
